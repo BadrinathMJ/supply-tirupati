@@ -1,0 +1,4 @@
+[core]
+    remote = mayur_dvc
+['remote "mayur_dvc"']
+    url = C:\Users\msi-pc\AppData\Local\Temp\mayur_dvc
